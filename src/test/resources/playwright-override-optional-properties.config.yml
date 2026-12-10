@@ -1,0 +1,15 @@
+playwright:
+  create-options:
+    env:
+      ENV_VAR_1: "env-var-value-1"
+      ENV_VAR_2: "env-var-value-2"
+
+  browser:
+    launch-options:
+      args:
+        - "arg 1"
+        - "arg 2"
+        - "arg 3"
+        - "arg 4"
+      artifacts-dir: "./dummy/path"
+      channel: "test channel"
