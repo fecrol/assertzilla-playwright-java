@@ -95,11 +95,11 @@ public interface PlaywrightConfiguration {
 
                     Optional<Path> pfxPath();
 
-                    byte[] cert();
+                    Optional<byte[]> cert();
 
-                    byte[] key();
+                    Optional<byte[]> key();
 
-                    byte[] pfx();
+                    Optional<byte[]> pfx();
 
                     Optional<String> passphrase();
                 }
