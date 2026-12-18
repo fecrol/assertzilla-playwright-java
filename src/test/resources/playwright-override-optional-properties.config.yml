@@ -1,15 +1,101 @@
 playwright:
   create-options:
     env:
-      ENV_VAR_1: "env-var-value-1"
-      ENV_VAR_2: "env-var-value-2"
+      ENV_VAR_1: env-var-value-1
+      ENV_VAR_2: env-var-value-2
 
   browser:
     launch-options:
       args:
-        - "arg 1"
-        - "arg 2"
-        - "arg 3"
-        - "arg 4"
-      artifacts-dir: "./dummy/path"
-      channel: "test channel"
+        - arg 1
+        - arg 2
+        - arg 3
+        - arg 4
+      artifacts-dir: ./dummy/path
+      channel: test channel
+      chromium-sandbox: false
+      downloads-path: ./dummy/downloads/path
+      env:
+        BROWSER_ENV_VAR_1: browser-env-var-value-1
+        BROWSER_ENV_VAR_2: browser-env-var-value-2
+        BROWSER_ENV_VAR_3: browser-env-var-value-3
+      executable-path: ./dummy/executable/path
+      firefox-user-prefs:
+        user-pref-1: user-pref-value-1
+        user-pref-2: user-pref-value-2
+      handle-sighup: true
+      handle-sigint: false
+      handle-sigterm: true
+      ignore-default-args:
+        - --headless
+        - --incognito
+      proxy:
+        server: www.my-proxy.io
+        bypass: hello
+        username: my-secret-username
+        password: my-secret-password
+      traces-dir: ./dummy/traces/dir/path
+
+    context-options:
+      accept-downloads: true
+      base-url: https://www.my-dummy-site.io
+      bypass-csp: false
+      client-certificates:
+        - origin: https://client-cert.my-dummy-site.io
+          cert-path: ./certs/client.crt
+          key-path: ./certs/client.key
+          pfx-path: ./certs/client.pfx
+          passphrase: my-key-passphrase
+      contrast: more
+      device-scale-factor: 12345678
+      extra-http-headers:
+        Content-Type: application/json
+        Host: https://www.my-fake-host
+        User-Agent: Mozilla
+      forced-colors: active
+      geolocation:
+        latitude: 123.23
+        longitude: 321.32
+        accuracy: 100.01
+      has-touch: true
+      http-credentials:
+        username: super.secret.username
+        password: super.secret.password
+        origin: https://www.super-secret-origin.com
+        send: unauthorized
+      ignore-https-errors: false
+      is-mobile: true
+      java-script-enabled: false
+      locale: en_GB
+      offline: true
+      permissions:
+        - Permission 1
+        - Permission 2
+        - Permission 3
+      proxy:
+        server: www.my-other-proxy.io
+        bypass: hello-there
+        username: my-other-secret-username
+        password: my-other-secret-password
+      record-har-content: embed
+      record-har-mode: minimal
+      record-har-omit-content: false
+      record-har-path: ./record/har/path
+      record-har-url-filter: /orders/**/*
+      record-video-dir: ./record/video/dir
+      record-video-size:
+        width: 400
+        height: 200
+      reduced-motion: no preference
+      screen-size:
+        width: 600
+        height: 300
+      service-workers: block
+      storage-state: my storage state
+      storage-state-path: ./storage/state/path
+      strict-selectors: true
+      timezone-id: "London"
+      user-agent: "Mozilla"
+      viewport-size:
+        width: 800
+        height: 400
